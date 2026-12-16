@@ -2,6 +2,294 @@
 @tailwind components;
 @tailwind utilities;
 
+.collapse-event {
+  --collapse-event-accent: 190, 24, 64;
+  --collapse-event-noise-opacity: 0.035;
+  --collapse-event-artifact-opacity: 0.14;
+}
+
+.collapse-event::before,
+.collapse-event::after {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  pointer-events: none;
+  content: "";
+}
+
+.collapse-event::before {
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 3px,
+    rgba(var(--collapse-event-accent), 0.3) 4px
+  );
+  opacity: 0.025;
+}
+
+.collapse-event::after {
+  background: radial-gradient(
+    ellipse at center,
+    transparent 45%,
+    rgba(var(--collapse-event-accent), 0.24) 100%
+  );
+  opacity: 0.03;
+}
+
+.collapse-event--unstable::before {
+  opacity: 0.055;
+}
+
+.collapse-event--unstable {
+  --collapse-event-noise-opacity: 0.055;
+  --collapse-event-artifact-opacity: 0.2;
+}
+
+.collapse-event--critical::before {
+  opacity: 0.1;
+}
+
+.collapse-event--critical {
+  --collapse-event-noise-opacity: 0.075;
+  --collapse-event-artifact-opacity: 0.26;
+}
+
+.collapse-event--critical::after {
+  opacity: 0.09;
+}
+
+.collapse-event--overload::before {
+  opacity: 0.15;
+  animation: collapse-signal 5s ease-in-out infinite;
+}
+
+.collapse-event--overload {
+  --collapse-event-noise-opacity: 0.1;
+  --collapse-event-artifact-opacity: 0.34;
+}
+
+.collapse-event--overload::after,
+.collapse-event--shutdown::after {
+  opacity: 0.13;
+}
+
+.collapse-event--shutdown::before {
+  opacity: 0.2;
+}
+
+.collapse-event--shutdown {
+  --collapse-event-noise-opacity: 0.12;
+  --collapse-event-artifact-opacity: 0.4;
+}
+
+.collapse-event-artifacts,
+.collapse-event-artifacts::before {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  pointer-events: none;
+}
+
+.collapse-event-artifacts::before {
+  content: "";
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+  opacity: var(--collapse-event-noise-opacity);
+  animation: collapse-noise 0.24s steps(2, end) infinite;
+}
+
+.collapse-missing-texture {
+  position: fixed;
+  width: 82px;
+  height: 54px;
+  border: 1px dashed rgba(100, 116, 139, 0.66);
+  border-radius: 4px;
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(148, 163, 184, 0.12) 0,
+    rgba(148, 163, 184, 0.12) 5px,
+    rgba(15, 23, 42, 0.08) 5px,
+    rgba(15, 23, 42, 0.08) 10px
+  );
+  box-shadow: 0 0 18px rgba(15, 23, 42, 0.12);
+  opacity: var(--collapse-event-artifact-opacity);
+  transform: rotate(-3deg);
+}
+
+.collapse-missing-texture::before {
+  position: absolute;
+  top: 7px;
+  left: 8px;
+  width: 22px;
+  height: 18px;
+  border: 1px solid currentColor;
+  background:
+    linear-gradient(140deg, transparent 48%, currentColor 50% 54%, transparent 56%),
+    linear-gradient(35deg, transparent 42%, currentColor 44% 48%, transparent 50%);
+  content: "";
+}
+
+.collapse-missing-texture::after {
+  position: absolute;
+  right: 5px;
+  bottom: 6px;
+  left: 5px;
+  overflow: hidden;
+  color: #475569;
+  content: "TEXTURE LOST";
+  font: 700 7px/1 monospace;
+  letter-spacing: 0.08em;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.dark .collapse-missing-texture {
+  color: #cbd5e1;
+  border-color: rgba(203, 213, 225, 0.62);
+  background-color: rgba(15, 23, 42, 0.38);
+}
+
+.dark .collapse-missing-texture::after {
+  color: #cbd5e1;
+}
+
+.collapse-missing-texture:nth-child(1) {
+  top: 22%;
+  left: 3%;
+}
+
+.collapse-missing-texture:nth-child(2) {
+  top: 39%;
+  right: 4%;
+  transform: rotate(4deg) scale(0.82);
+}
+
+.collapse-missing-texture:nth-child(3) {
+  top: 59%;
+  left: 10%;
+  transform: rotate(2deg) scale(0.7);
+}
+
+.collapse-missing-texture:nth-child(4) {
+  top: 72%;
+  right: 14%;
+  transform: rotate(-5deg) scale(0.9);
+}
+
+.collapse-missing-texture:nth-child(5) {
+  top: 86%;
+  left: 34%;
+  transform: rotate(3deg) scale(0.68);
+}
+
+.collapse-missing-texture:nth-child(6) {
+  top: 31%;
+  left: 58%;
+  transform: rotate(-2deg) scale(0.62);
+}
+
+.collapse-missing-texture:nth-child(7) {
+  top: 91%;
+  right: 31%;
+  transform: rotate(5deg) scale(0.72);
+}
+
+.collapse-event--unstable h1,
+.collapse-event--critical h1,
+.collapse-event--overload h1,
+.collapse-event--shutdown h1 {
+  text-shadow: 1px 0 rgba(244, 63, 94, 0.16);
+}
+
+.collapse-event--critical h1,
+.collapse-event--overload h1,
+.collapse-event--shutdown h1 {
+  text-shadow: 1px 0 rgba(244, 63, 94, 0.24), -1px 0 rgba(99, 102, 241, 0.16);
+}
+
+.collapse-event-banner {
+  position: relative;
+  z-index: 41;
+  color: #7f1d1d;
+  border-color: rgba(239, 68, 68, 0.3);
+  background: linear-gradient(110deg, rgba(254, 242, 242, 0.96), rgba(255, 247, 237, 0.94));
+}
+
+.dark .collapse-event-banner {
+  color: #fecaca;
+  border-color: rgba(248, 113, 113, 0.32);
+  background: linear-gradient(110deg, rgba(69, 10, 10, 0.94), rgba(67, 20, 7, 0.9));
+}
+
+.collapse-event-banner--signal {
+  color: #854d0e;
+  border-color: rgba(234, 179, 8, 0.35);
+  background: linear-gradient(110deg, rgba(254, 252, 232, 0.96), rgba(255, 247, 237, 0.94));
+}
+
+.dark .collapse-event-banner--signal {
+  color: #fde68a;
+  border-color: rgba(250, 204, 21, 0.28);
+  background: linear-gradient(110deg, rgba(66, 32, 6, 0.94), rgba(67, 20, 7, 0.9));
+}
+
+.collapse-event-banner--overload,
+.collapse-event-banner--shutdown {
+  box-shadow: 0 0 28px rgba(239, 68, 68, 0.16);
+}
+
+.collapse-event-cpu-meter {
+  appearance: none;
+  background: rgba(127, 29, 29, 0.16);
+}
+
+.collapse-event-cpu-meter::-webkit-progress-bar {
+  border-radius: 9999px;
+  background: rgba(127, 29, 29, 0.16);
+}
+
+.collapse-event-cpu-meter::-webkit-progress-value {
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #f59e0b, #ef4444);
+}
+
+.collapse-event-cpu-meter::-moz-progress-bar {
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #f59e0b, #ef4444);
+}
+
+@keyframes collapse-signal {
+  0%,
+  100% {
+    opacity: 0.12;
+  }
+  50% {
+    opacity: 0.18;
+  }
+}
+
+@keyframes collapse-noise {
+  0% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(-1%, 1%);
+  }
+  50% {
+    transform: translate(1%, -1%);
+  }
+  75% {
+    transform: translate(1%, 1%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .collapse-event--overload::before,
+  .collapse-event-artifacts::before {
+    animation: none;
+  }
+}
+
 .App {
   text-align: center;
 }
