@@ -12,6 +12,142 @@
           "qty": 400000
         }
       }
+    },
+    {
+      "id": "Thanku1",
+      "title": { "ko": "지금까지 냥식타를 사랑해주셔서 감사합니다!", "en": "" },
+      "desc": { "ko": "무료 1만 호감도", "en": "" },
+      "start": "2026-12-17",
+      "end": "2027-01-02",
+      "cost": { "Coin": 0, "Reputation": 0, "Crystal": 0 },
+      "reward": {
+        "Affection": {
+          "qty": 10000
+        }
+      }
+    },
+    {
+      "id": "Thanku2",
+      "title": { "ko": "지금까지 냥식타를 사랑해주셔서 감사합니다!", "en": "" },
+      "desc": { "ko": "무료 10만 냥냥패스XP", "en": "" },
+      "start": "2026-12-18",
+      "end": "2027-01-02",
+      "cost": { "Coin": 0, "Reputation": 0, "Crystal": 0 },
+      "reward": {
+        "NyangPassXP": {
+          "qty": 100000
+        }
+      }
+    },
+    {
+      "id": "Thanku3",
+      "title": { "ko": "지금까지 냥식타를 사랑해주셔서 감사합니다!", "en": "" },
+      "desc": { "ko": "무료 100만 호감도와 코인", "en": "" },
+      "start": "2026-12-19",
+      "end": "2027-01-02",
+      "cost": { "Coin": 0, "Reputation": 0, "Crystal": 0 },
+      "reward": {
+        "Affection": {
+          "qty": 1000000
+        },
+        "Coin": {
+          "qty": 1000000
+        }
+      }
+    },
+    {
+      "id": "Thanku4",
+      "title": { "ko": "지금까지 냥식타를 사랑해주셔서 감사합니다!", "en": "" },
+      "desc": { "ko": "무료 59 메가박스", "en": "" },
+      "start": "2026-12-20",
+      "end": "2027-01-02",
+      "cost": { "Coin": 0, "Reputation": 0, "Crystal": 0 },
+      "reward": {
+        "MegaBox": {
+          "qty": 59
+        }
+      }
+    },
+    {
+      "id": "Thanku5",
+      "title": { "ko": "지금까지 냥식타를 사랑해주셔서 감사합니다!", "en": "" },
+      "desc": { "ko": "무료 145 전설 냥냥드롭", "en": "" },
+      "start": "2026-12-21",
+      "end": "2027-01-02",
+      "cost": { "Coin": 0, "Reputation": 0, "Crystal": 0 },
+      "reward": {
+        "NyangDrop": {
+          "rarity": 4,
+          "cnt": 1,
+          "qty": 145
+        }
+      }
+    },
+    {
+      "id": "Thanku6",
+      "title": { "ko": "지금까지 냥식타를 사랑해주셔서 감사합니다!", "en": "" },
+      "desc": { "ko": "무료 10 울트라 냥냥드롭", "en": "" },
+      "start": "2026-12-22",
+      "end": "2027-01-02",
+      "cost": { "Coin": 0, "Reputation": 0, "Crystal": 0 },
+      "reward": {
+        "NyangDrop": {
+          "rarity": 5,
+          "cnt": 8,
+          "qty": 10
+        }
+      }
+    },
+    {
+      "id": "Thanku7",
+      "title": { "ko": "지금까지 냥식타를 사랑해주셔서 감사합니다!", "en": "" },
+      "desc": { "ko": "무료 100억 코인과 100만 호감도", "en": "" },
+      "start": "2026-12-23",
+      "end": "2027-01-02",
+      "cost": { "Coin": 0, "Reputation": 0, "Crystal": 0 },
+      "reward": {
+        "Affection": {
+          "qty": 1000000
+        },
+        "Coin": {
+          "qty": 10000000000
+        }
+      }
+    },
+    {
+      "id": "Thanku8",
+      "title": { "ko": "지금까지 냥식타를 사랑해주셔서 감사합니다!", "en": "" },
+      "desc": { "ko": "무료 100만 코인, 호감도, 보석, 냥냥패스XP", "en": "" },
+      "start": "2026-12-24",
+      "end": "2027-01-02",
+      "cost": { "Coin": 0, "Reputation": 0, "Crystal": 0 },
+      "reward": {
+        "Affection": {
+          "qty": 1000000
+        },
+        "Coin": {
+          "qty": 1000000
+        },
+        "Crystal": {
+          "qty": 1000000
+        },
+        "NyangPassXP":{
+          "qty":1000000
+        }
+      }
+    },
+    {
+      "id": "Thanku9",
+      "title": { "ko": "지금까지 냥식타를 사랑해주셔서 감사합니다!", "en": "" },
+      "desc": { "ko": "무료 100메가박스 및 업데이트 다운로드!", "en": "" },
+      "start": "2026-12-25",
+      "end": "2027-01-02",
+      "cost": { "Coin": 0, "Reputation": 0, "Crystal": 0 },
+      "reward": {
+        "MegaBox": {
+          "qty": 100
+        }
+      }
     }
   ]
 }
