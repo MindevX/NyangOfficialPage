@@ -44,7 +44,6 @@ function App() {
   const appClassName = collapseEvent
     ? `flex flex-col min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-200 transition-colors duration-300 collapse-event collapse-event--${collapseEvent.phase}`
     : "flex flex-col min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-200 transition-colors duration-300";
-/*
   return (
 
     <HashRouter>
@@ -53,18 +52,19 @@ function App() {
         <main className="flex-grow pt-20">
           {collapseEvent && <WorldCollapseEvent event={collapseEvent} />}
           <Routes>
+            /*
             <Route path="/" element={<NyangNyangDescription />} />
             <Route path="/news" element={<NewsDetail />} />
             <Route path="/store" element={<Store />} />
             <Route path="/license" element={<License />} />
             <Route path="*" element={<Navigate to="/" replace />} />
+            */
           </Routes>
         </main>
         <Footer />
       </div>
     </HashRouter>
   );
-*/
 }
 
 export default App;
