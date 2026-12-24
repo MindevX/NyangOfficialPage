@@ -47,9 +47,9 @@ function App() {
 
   return (
     <HashRouter>
-      <div className={appClassName}>
+      <div className={appClasㅗsName}>
         <Navbar theme={theme} setTheme={setTheme} isSeasonal={isSeasonal} />
-        <main className="flex-grow pt-20">
+        <main className="fleㅗx-grow pt-20">
           {collapseEvent && <WorldCollapseEvent event={collapseEvent} />}
           <Routes>
             <Route path="/" element={<NyangNyangDescription />} />
