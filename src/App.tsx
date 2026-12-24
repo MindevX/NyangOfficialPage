@@ -46,10 +46,11 @@ function App() {
     : "flex flex-col min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-200 transition-colors duration-300";
 
   return (
+//*
     <HashRouter>
-      <div className={appClasㅗsName}>
+      <div className={appClassName}>
         <Navbar theme={theme} setTheme={setTheme} isSeasonal={isSeasonal} />
-        <main className="fleㅗx-grow pt-20">
+        <main className="flex-grow pt-20">
           {collapseEvent && <WorldCollapseEvent event={collapseEvent} />}
           <Routes>
             <Route path="/" element={<NyangNyangDescription />} />
@@ -62,6 +63,7 @@ function App() {
         <Footer />
       </div>
     </HashRouter>
+*//
   );
 }
 
