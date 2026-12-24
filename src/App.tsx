@@ -2,15 +2,17 @@ import React, { useState, useEffect } from "react";
 import {
   HashRouter,
   Routes,
-  Route,
-  Navigate,
+{/*  Route,
+  Navigate,*/}
 } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+{/*
 import NyangNyangDescription from "./pages/NyangNyangDescription";
 import NewsDetail from "./pages/NewsDetail";
 import Store from "./pages/Store";
 import License from "./pages/License";
+*/}
 import WorldCollapseEvent from "./components/WorldCollapseEvent";
 import { getWorldCollapseEventState } from "./utils/worldCollapseEvent";
 import "./App.css";
