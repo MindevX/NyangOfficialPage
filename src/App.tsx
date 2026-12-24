@@ -52,13 +52,11 @@ function App() {
         <main className="flex-grow pt-20">
           {collapseEvent && <WorldCollapseEvent event={collapseEvent} />}
           <Routes>
-            /*
-            <Route path="/" element={<NyangNyangDescription />} />
-            <Route path="/news" element={<NewsDetail />} />
-            <Route path="/store" element={<Store />} />
-            <Route path="/license" element={<License />} />
-            <Route path="*" element={<Navigate to="/" replace />} />
-            */
+           // <Route path="/" element={<NyangNyangDescription />} />
+           // <Route path="/news" element={<NewsDetail />} />
+           // <Route path="/store" element={<Store />} />
+           // <Route path="/license" element={<License />} />
+           // <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </main>
         <Footer />
