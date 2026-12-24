@@ -5,15 +5,15 @@ import {
 } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import WorldCollapseEvent from "./components/WorldCollapseEvent";
+import { getWorldCollapseEventState } from "./utils/worldCollapseEvent";
+import "./App.css";
 {/*
 import NyangNyangDescription from "./pages/NyangNyangDescription";
 import NewsDetail from "./pages/NewsDetail";
 import Store from "./pages/Store";
 import License from "./pages/License";
 */}
-import WorldCollapseEvent from "./components/WorldCollapseEvent";
-import { getWorldCollapseEventState } from "./utils/worldCollapseEvent";
-import "./App.css";
 
 function App() {
   const [theme, setTheme] = useState(() => {
